@@ -1,0 +1,40 @@
+create dabase on mysql name 'profiles'
+
+>executer ces commandes sql
+
+
+CREATE TABLE profiles (
+  Nom varchar(50),
+  Prenom varchar (50),
+  DateDeNaissance date,
+  CIN varchar(50) PRIMARY KEY,
+  File varchar(50),
+  DateModification DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+
+
+
+ 
+
+
+
+INSERT INTO profiles (Nom, Prenom, DateDeNaissance, CIN, File) VALUES
+('El Amrani', 'Saad', '1998-05-12', 'AB123456', 'file1.pdf'),
+('Bennani', 'Sara', '1997-11-03', 'CD234567', 'file2.pdf'),
+('Haddad', 'Youssef', '1999-07-21', 'EF345678', 'file3.pdf'),
+('Ouarzazi', 'Lina', '2000-02-15', 'GH456789', 'file4.pdf'),
+('Chraibi', 'Rachid', '1998-09-10', 'IJ567890', 'file5.pdf'),
+('Aziz', 'Nora', '1997-12-29', 'KL678901', 'file6.pdf'),
+('Mehdi', 'Amine', '1999-06-05', 'MN789012', 'file7.pdf'),
+('Fassi', 'Salma', '2000-03-18', 'OP890123', 'file8.pdf'),
+('Rifai', 'Imane', '1998-08-22', 'QR901234', 'file9.pdf'),
+('Touil', 'Adam', '1997-10-30', 'ST012345', 'file10.pdf');
+
+
+
+ 
+
+
+
+ 

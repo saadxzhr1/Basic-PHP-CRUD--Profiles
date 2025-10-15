@@ -1,0 +1,132 @@
+
+
+div.main {
+  width: 70%;
+  margin: 50px auto;
+  text-align: left;
+  padding: 20px; 
+  background: rgb(99, 107, 119);
+  border-radius: 5px;
+  
+}
+
+img{
+
+  position: center;
+  display: block;
+  width: 60%;
+  margin: 50px auto;
+  text-align: center;
+  padding: 20px; 
+  border: 1px solid #bbbbbb; 
+  border-radius: 5px;
+}
+form {
+  position: center;
+  display: block;
+  width: 80%;
+  margin: 50px auto;
+  text-align: center;
+  padding: 20px; 
+  border: 1px solid #3c3950; 
+  border-radius: 5px;
+}
+
+#export-form {
+  position: center;
+  display: block;
+  width: 60%;
+  margin: 50px auto;
+  text-align: center;
+  padding: 20px; 
+  border: 1px solid #bbbbbb; 
+  border-radius: 5px;
+
+}
+
+input {
+  width: 80%;
+  margin-left:  10%;
+  padding: 5px 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+
+p {
+  width: 20%;
+  margin-left:  15%;
+  font-size: 16px;
+  font-display: left;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+
+
+
+button {
+  float: center;
+  padding: 10px 50px;
+  margin-top: 30px;
+  margin-left: 37%;
+  margin-right: 37%;
+  font-size: 15px;
+  color: white;
+  background: rgb(41, 51, 65);
+  border: black;
+  border-radius: 2px;
+}
+
+#viewprofiles{
+  align-items: center;
+  padding: 10px 50px;
+  margin-top: 10px;
+  
+  width:80%;
+  margin-left: 60px;
+  font-size: 15px;
+  color: white;
+  background: rgb(41, 51, 65);
+  border: black;
+  border-radius: 2px;
+}
+
+#viewprofiles:hover{
+  background-color: rgb(98, 111, 136);
+  color: white;
+}
+
+button:hover {
+  background-color: rgb(98, 111, 136);
+  color: white;
+} 
+
+table{
+  background: rgba(231, 222, 222, 0.767);
+  width: 80%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  text-align: left;
+}
+tr {
+  border-bottom: 1px solid #cbcbcb;
+}
+th, td{
+  border: none;
+  height: 30px;
+  padding: 2px;
+}
+tr:hover {
+  background: #F5F5F5;
+}
+
+
+td a {
+  background: rgb(41, 51, 65);
+  border: black;
+  border-radius: 2px;
+  text-decoration: none;
+  padding: 2px 5px;
+  color: white;
+}
+
